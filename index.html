@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>2026 Oscars Ranking Game</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <h1>2026 Oscars Ranking Game</h1>
+  <p>Do you know which movies won the most awards at the 2026 Academy Awards? Drag the movies into the slots based on how many Oscars you think they took home! After you've dragged all 6 in, you can check your answers. Keep trying until you get them all right, or reveal the answers to see all the awards a movie was nominated for and which awards they won.</p>
+
+  <div class="main-layout">
+
+    <!-- LEFT: MOVIES -->
+    <div>
+      <h2>Your Options</h2>
+      <div id="movie-list">
+
+        <div class="movie" draggable="true" data-rank="1">
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5d/One_Battle_After_Another.jpg/250px-One_Battle_After_Another.jpg" alt="One Battle After Another" draggable="false">
+          <p>One Battle After Another</p>
+        </div>
+
+        <div class="movie" draggable="true" data-rank="2">
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Sinners_%282025_film%29_poster.jpg/250px-Sinners_%282025_film%29_poster.jpg" alt="Sinners" draggable="false">
+          <p>Sinners</p>
+        </div>
+
+        <div class="movie" draggable="true" data-rank="3">
+          <img src="https://upload.wikimedia.org/wikipedia/en/9/94/Frankenstein_2025_film_poster.jpg" alt="Frankenstein" draggable="false">
+          <p>Frankenstein</p>
+        </div>
+
+        <div class="movie" draggable="true" data-rank="5">
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/1/1f/Hamnet_film_poster.jpeg/250px-Hamnet_film_poster.jpeg" alt="Hamnet" draggable="false">
+          <p>Hamnet</p>
+        </div>
+
+        <div class="movie" draggable="true" data-rank="4">
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/9/93/KPDHposter.jpeg/250px-KPDHposter.jpeg" alt="KPOP Demon Hunters" draggable="false">
+          <p>KPOP Demon Hunters</p>
+        </div>
+
+        <div class="movie" draggable="true" data-rank="6">
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Weapons_film_2025.jpeg/250px-Weapons_film_2025.jpeg" alt="Weapons" draggable="false">
+          <p>Weapons</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RIGHT: RANKING -->
+    <div id="ranking-container">
+      <h2>Your Ranking</h2>
+      <div id="ranking">
+        <div class="slot" data-position="1"></div>
+        <div class="slot" data-position="2"></div>
+        <div class="slot" data-position="3"></div>
+        <div class="slot" data-position="4"></div>
+        <div class="slot" data-position="5"></div>
+        <div class="slot" data-position="6"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BUTTONS -->
+  <button class="button-54" onclick="checkAnswer()">Check Answer</button>
+
+  <button 
+    id="revealButton" 
+    class="button-54" 
+    onclick="revealAnswer()" 
+    style="display:none;"
+  >
+    Reveal Full Noms and Wins
+  </button>
+
+  <!-- RESULT -->
+  <p id="result"></p>
+
+  <!-- ANSWERS -->
+  <div id="answerSection" style="display:none;">
+    <h2>Correct Results</h2>
+    <p>Wins are in bold.</p>
+    <ul id="answerList"></ul>
+  </div>
+
+  <!-- SCRIPT -->
+  <script src="./script.js"></script>
+
+</body>
+</html>
